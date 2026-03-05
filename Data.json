@@ -1,0 +1,42 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "John Doe",
+            "email": "john@example.com",
+            "age": 28
+        },
+        {
+            "id": 2,
+            "name": "Jane Smith",
+            "email": "jane@example.com",
+            "age": 32
+        },
+        {
+            "id": 3,
+            "name": "Bob Johnson",
+            "email": "bob@example.com",
+            "age": 25
+        }
+    ],
+    "products": [
+        {
+            "id": 101,
+            "name": "Laptop",
+            "price": 999.99,
+            "category": "Electronics"
+        },
+        {
+            "id": 102,
+            "name": "Mouse",
+            "price": 29.99,
+            "category": "Electronics"
+        },
+        {
+            "id": 103,
+            "name": "Keyboard",
+            "price": 79.99,
+            "category": "Electronics"
+        }
+    ]
+}
